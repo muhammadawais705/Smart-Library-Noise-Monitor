@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+    color: #1f2937;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Main Current Status Box */
+.status-box {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.red-alert {
+    background-color: #dc2626;
+}
+
+.status-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.rule-note {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* 3 Overview Cards */
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    color: white;
+}
+
+.green {
+    background-color: #16a34a;
+}
+
+.yellow {
+    background-color: #d97706;
+}
+
+.red {
+    background-color: #dc2626;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #1f2937;
+    color: white;
+}
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 15px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library Noise Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smart Library Noise Monitoring Dashboard</h1>
+        <p class="subtitle">Real-Time Sound Level & Alert Status</p>
+
+        <!-- Current Live Status Box (Loud Alert Demo) -->
+        <div class="status-box red-alert">
+            <h2>Current Noise Level: 75 dB</h2>
+            <p class="status-text">STATUS: LOUD ALERT (Too Noisy!)</p>
+            <p class="rule-note">Rule: Below 50 dB = Green | 50–70 dB = Yellow | Above 70 dB = Red Alert</p>
+        </div>
+
+        <!-- 3 Status Cards Overview -->
+        <div class="cards">
+            <div class="card green">
+                <h3>Normal (&lt; 50 dB)</h3>
+                <p>Calm Library Environment</p>
+            </div>
+            <div class="card yellow">
+                <h3>Warning (50–70 dB)</h3>
+                <p>Noise is Rising</p>
+            </div>
+            <div class="card red">
+                <h3>Loud Alert (&gt; 70 dB)</h3>
+                <p>Buzzer &amp; Alert Active</p>
+            </div>
+        </div>
+
+        <!-- Recent Noise Readings Table -->
+        <h2>Recent Library Noise Records</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Noise Level (dB)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>09:00 AM</td>
+                    <td>45 dB</td>
+                    <td><span class="badge green">Normal</span></td>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>68 dB</td>
+                    <td><span class="badge yellow">Warning</span></td>
+                </tr>
+                <tr>
+                    <td>10:30 AM</td>
+                    <td>75 dB</td>
+                    <td><span class="badge red">Loud Alert</span></td>
+                </tr>
+                <tr>
+                    <td>11:00 AM</td>
+                    <td>48 dB</td>
+                    <td><span class="badge green">Normal</span></td>
+                </tr>
+                <tr>
+                    <td>01:30 PM</td>
+                    <td>90 dB</td>
+                    <td><span class="badge red">Loud Alert</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
